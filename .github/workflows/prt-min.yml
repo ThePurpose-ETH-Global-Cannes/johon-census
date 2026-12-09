@@ -1,0 +1,9 @@
+name: prt-min
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+jobs:
+  hi:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
